@@ -43,7 +43,7 @@
         "requirejs": "^2.2.0",
         "typescript": "3.0.3",
         "public-ip": "^2.3.5",
-        "webpack": "2.5.1",
+        "webpack": "5.94.0",
         "webpack-stream": "^3.2.0"
     }
 }
